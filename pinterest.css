@@ -1,0 +1,26 @@
+body {
+	margin:0px;
+	padding:0px;
+	color:black;	
+}
+
+aside {
+	width:68px;
+	border-right:1px solid grey;
+	height:100%
+}
+
+aside i {
+	font-size:28px;
+	padding:1%;
+	margin:5% 3%;
+	padding:1% 2% 
+}
+
+nav i:first-child {
+	color:red
+}
+
+nav i:last-child {
+	margin-top:6%
+}
