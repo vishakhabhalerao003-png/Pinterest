@@ -1,26 +1,196 @@
+* {
+	box-sizing: border-box;
+}
+
 body {
-	margin:0px;
-	padding:0px;
-	color:black;	
+	margin: 0;
+	padding: 0;
+	color: black;
 }
 
 aside {
-	width:68px;
-	border-right:1px solid grey;
-	height:100%
+	width: 82px;
+	height: 720px;
+	border-right: 1px solid #ddd;
+	position: fixed;
+	top: 0;
+	left: 0;
+	background-color: white;
 }
 
-aside i {
-	font-size:28px;
-	padding:1%;
-	margin:5% 3%;
-	padding:1% 2% 
+nav {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	height: 100%;
 }
 
-nav i:first-child {
-	color:red
+nav a , nav i {
+	color: black;
+	font-size: 27px;
+	text-decoration: none;
+	padding: 18px;
+}
+
+.color {
+	color: red;
 }
 
 nav i:last-child {
-	margin-top:6%
+	margin-top: 60px;
+}
+
+main {
+	margin-left: 82px;
+	padding: 20px;
+}
+
+.search-bar:hover {}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #efefec;
+    border-radius: 15px;
+    padding: 10px 18px;
+    height: 55px;
+    width: 90%;
+    margin-bottom: 35px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+    margin-left: 18px;
+    margin-top: -35px;
+}
+
+.profile img {
+    border-radius: 50%;
+    width: 28px;
+}
+
+.search {
+    display: inline-block;
+    width: 78%;
+}
+
+.search input {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    padding: 10px;
+    width: 90%;
+}
+
+.search-icons i {
+	margin:5px
+}
+
+.search-icons {
+    display: inline-block;
+    font-size: 24px;
+    margin-right: 25px;
+}
+
+.search-icons i:hover {
+	background-color:white;
+	border-radius:10px;
+}
+
+h3 {
+	border-bottom: 2px solid black;
+	width: 28px;
+	padding-bottom: 8px;
+}
+
+.posts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+    width: 100%;
+	flex-direction: column;
+}
+
+.pin {
+    position: relative;
+    width: 18%;
+    border: 1px solid darkred;
+    border-radius: 17px;
+	height:100%;
+    overflow: hidden;
+	margin-top:1%
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+}
+
+.actions {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	opacity: 0;
+}
+
+.actions button:hover {
+	background-color:darkred
+}
+
+.actions a {
+	background-color: white;
+	color: black;
+	padding: 10px;
+	border-radius: 50%;
+	font-size: 18px;
+	text-decoration: none;
+}
+
+.actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    opacity: 0;
+}
+
+.pin:hover .actions {
+    opacity: 1;
+}
+
+.actions button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #e60023;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 17px;
+    font-size: 15px;
+}
+
+.actions i {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
 }
