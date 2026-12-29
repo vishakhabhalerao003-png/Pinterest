@@ -45,7 +45,14 @@ main {
 	padding: 20px;
 }
 
-.search-bar:hover {}
+.new {
+	height:50%;
+	width:100%;
+}
+
+section div {	
+    position: relative;
+}
 
 .top-header {
     display: flex;
@@ -116,25 +123,39 @@ h3 {
 .posts {
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 28px;
     margin-top: 25px;
     width: 100%;
-	flex-direction: column;
 }
 
 .pin {
-    position: relative;
-    width: 18%;
-    border: 1px solid darkred;
-    border-radius: 17px;
-	height:100%;
-    overflow: hidden;
+    width: 23%;
+	height:500px;
 	margin-top:1%
 }
 
 .pin img {
     width: 100%;
-    display: block;
+	height:100%;
+}
+
+.border1 {
+    border: 2px solid darkred;
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+.border > div {
+	outline:3px dashed darkred;
+	border-radius: 17px;
+    overflow: hidden;
+}
+
+section > section{
+	width:50%;
+	display:flex;
+	flex-wrap: wrap;
+	gap:3%;
 }
 
 .actions {
@@ -144,7 +165,6 @@ h3 {
 	display: flex;
 	align-items: center;
 	gap: 10px;
-	opacity: 0;
 }
 
 .actions button:hover {
@@ -169,7 +189,7 @@ h3 {
     opacity: 0;
 }
 
-.pin:hover .actions {
+section div:hover .actions {
     opacity: 1;
 }
 
